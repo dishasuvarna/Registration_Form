@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Registration Form</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="box">
+<h2>Online Registration Form</h2>
+<form id="regForm" action="submit.php" method="post">
+  <label>Full Name</label><input type="text" name="name" id="name">
+  <span class="err" id="e_name">Enter a valid name (letters only).</span>
+  <label>Email</label><input type="email" name="email" id="email">
+  <span class="err" id="e_email">Enter a valid email.</span>
+  <label>Phone</label><input type="tel" name="phone" id="phone">
+  <span class="err" id="e_phone">Enter a 10-digit phone number.</span>
+  <label>Date of Birth</label><input type="date" name="dob" id="dob">
+  <span class="err" id="e_dob">Select date of birth.</span>
+  <label>Gender</label>
+  <input type="radio" name="gender" value="Female" checked> Female
+  <input type="radio" name="gender" value="Male"> Male
+  <label>Course</label>
+  <select name="course" id="course"><option value="">-- Select --</option>
+    <option>B.E. CSE</option><option>B.E. ISE</option><option>B.E. ECE</option></select>
+  <span class="err" id="e_course">Select a course.</span>
+  <label>Address</label><textarea name="address" id="address" rows="3"></textarea>
+  <span class="err" id="e_address">Enter your address.</span>
+  <button type="submit">Submit</button>
+</form></div>
+<script src="jquery.min.js"></script><script src="script.js"></script>
+</body></html>
